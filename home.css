@@ -33,3 +33,11 @@
 .three{display:flex;margin:36px 0 38px}.three div{flex:1 1 0;background:#fff;border-radius:16px;border-top:6px solid #C8451B;padding:20px 22px 22px;font-size:1.25rem;line-height:1.35;box-shadow:0 10px 28px rgba(19,59,54,.1)}.three div+div{margin-left:18px}.three b{display:block;color:#56706c;font-size:1rem;margin-bottom:8px}
 .wait .l{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.wait .l.vis{opacity:1;transform:none}
 @media(max-width:1080px){.hlow p{font-size:1.1rem;margin-bottom:14px}.hbtn{display:block}.hbtn a{display:block;margin:12px 0 0;font-size:1.2rem;padding:15px 20px}.home .hbtn #play{margin:0 auto}.story{padding:46px 0 42px}.story p{font-size:1.25rem;margin-bottom:20px}.story .big{font-size:2rem;margin-bottom:24px}.three{display:block;margin:24px 0}.three div+div{margin:12px 0 0}}
+
+.how{margin-top:40px;background:#e6f2eb;border-radius:20px;padding:28px 30px 26px}
+.how h3{margin:0 0 18px;font-size:1.7rem;color:#123d40}
+.how ol{list-style:none;margin:0;padding:0;display:flex}
+.how li{flex:1;position:relative;padding:0 24px 0 62px;font-size:1.2rem;line-height:1.45}
+.how li b{position:absolute;left:0;top:0;width:46px;height:46px;line-height:46px;border-radius:50%;background:#126b65;color:#fff;text-align:center;font-size:1.4rem}
+.how p{margin:20px 0 0;font-size:1.3rem;font-weight:700;color:#123d40}
+@media(max-width:900px){.how{padding:22px 18px}.how ol{display:block}.how li{padding-right:0;margin-bottom:18px;min-height:46px}.how p{margin-top:4px}}
